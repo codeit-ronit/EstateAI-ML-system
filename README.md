@@ -152,6 +152,6 @@ Visit [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) to access the int
 
 ## 👩‍💻 Author
 
-**Janhvi Yadav**  
+**Ronit Kumar Choudhary**  
 B.Tech CSE (AI)  
 Aspiring ML Engineer | MLOps Enthusiast
